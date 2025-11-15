@@ -1,6 +1,6 @@
 # QueryForge: Unified Data Query Input
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mrabba30/queryforge-unified-data-query-input)
 
 QueryForge is a single, advanced, minimalist input component designed for a high-throughput data query platform. It consolidates all necessary query parameters—global time range, value type, value input, table and column selection with overrides, and file saving—into one cohesive, enterprise-grade user experience. The component uses progressive disclosure to maintain a clean, uncluttered interface while providing deep functionality on demand. It is built for performance, supporting large datasets and lists, and is designed with accessibility and responsiveness as core principles.
 
@@ -94,7 +94,7 @@ This project is configured for seamless deployment to the Cloudflare network usi
 
 Alternatively, you can deploy directly from your GitHub repository.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/mrabba30/queryforge-unified-data-query-input)
 
 ## Available Scripts
 
