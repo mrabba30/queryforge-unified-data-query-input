@@ -2,7 +2,6 @@ import { create } from 'zustand';
 import { immer } from 'zustand/middleware/immer';
 import { DateRange } from 'react-day-picker';
 import { addDays, subDays } from 'date-fns';
-import { mockUserFiles } from '@/lib/mock-data';
 // Data Structures
 export interface Column {
   name: string;
@@ -70,7 +69,7 @@ export const useQueryForgeStore = create<QueryForgeStore>()(
     value: '',
     selectedTables: {},
     saveToFile: false,
-    userFiles: mockUserFiles, // Initialize with mock data
+    userFiles: [],
     selectedFile: null,
     isPanelOpen: false,
     // Actions
