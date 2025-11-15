@@ -78,7 +78,8 @@ function updateWranglerJsonc() {
 
 function runSetupCommands() {
     const commands = [
-    "bun add react-virtuoso@^4.7.0"
+    "bun add react-virtuoso@^4.7.0",
+    "bun install react-virtuoso"
 ];
     
     if (commands.length === 0) {
